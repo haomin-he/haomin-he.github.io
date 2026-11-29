@@ -100,19 +100,15 @@ Please find my CV <a href="../assets/CV_Haomin_202611.pdf" target="_blank" rel="
 
 ---
 
-## Work in Progress
+## Selected Work in Progress
 
 **News Enrichment with AI**<br>
 <span style="font-size: 0.9em;">with Yoonjeong Park and <a href="https://sites.google.com/site/martaserragarcia/" target="_blank" rel="noopener noreferrer">Marta Serra-Garcia</a></span>
-<br>
-
-**Is the AI Penalty a Mistake? Concealment, Disclosure, and Inference in Advice**<br>
-<span style="font-size: 0.9em;">with <a href="https://sarthakjoshi.net/" target="_blank" rel="noopener noreferrer">Sarthak Joshi</a> and <a href="https://www.manshukhanna.com/" target="_blank" rel="noopener noreferrer">Manshu Khanna</a></span>
 <br>
 
 **Motivational Karmic Investment**<br>
 <span style="font-size: 0.9em;">with <a href="https://www.paulcheung.net/" target="_blank" rel="noopener noreferrer">Paul H. Y. Cheung</a> and <a href="https://sbus.hsu.edu.hk/biography/dr-li-king-king/" target="_blank" rel="noopener noreferrer">King King Li</a></span>
 <br>
 
-**Why Do Economists Adhere to the Practice of Alphabetical Author Ordering? Theory and Experimental Evidence**<br>
-<span style="font-size: 0.9em;">with <a href="https://www.ln.edu.hk/econ/people/faculty-economics/professor-fan-cheng-ze-simon" target="_blank" rel="noopener noreferrer">Simon Fan</a>, <a href="https://likklab.com/" target="_blank" rel="noopener noreferrer">King King Li</a>, <a href="https://sites.google.com/site/econyupang/home?authuser=0" target="_blank" rel="noopener noreferrer">Yu Pang</a>, and <a href="https://kangrong.weebly.com/" target="_blank" rel="noopener noreferrer">Kang Rong</a></span>
+**Reading the AI Label: Selection, Concealment, and Inference in Advice**<br>
+<span style="font-size: 0.9em;">with <a href="https://sarthakjoshi.net/" target="_blank" rel="noopener noreferrer">Sarthak Joshi</a> and <a href="https://www.manshukhanna.com/" target="_blank" rel="noopener noreferrer">Manshu Khanna</a></span>
