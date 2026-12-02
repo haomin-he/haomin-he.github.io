@@ -102,7 +102,7 @@ Please find my CV <a href="../assets/CV_Haomin_202611.pdf" target="_blank" rel="
 
 ## Selected Work in Progress
 
-**News Enrichment with AI**<br>
+**News Enrichment and Influence**<br>
 <span style="font-size: 0.9em;">with Yoonjeong Park and <a href="https://sites.google.com/site/martaserragarcia/" target="_blank" rel="noopener noreferrer">Marta Serra-Garcia</a></span>
 <br>
 
@@ -110,5 +110,5 @@ Please find my CV <a href="../assets/CV_Haomin_202611.pdf" target="_blank" rel="
 <span style="font-size: 0.9em;">with <a href="https://www.paulcheung.net/" target="_blank" rel="noopener noreferrer">Paul H. Y. Cheung</a> and <a href="https://sbus.hsu.edu.hk/biography/dr-li-king-king/" target="_blank" rel="noopener noreferrer">King King Li</a></span>
 <br>
 
-**Reading the AI Label: Selection, Concealment, and Inference in Advice**<br>
+**AI Use, Disclosure, and Social Learning**<br>
 <span style="font-size: 0.9em;">with <a href="https://sarthakjoshi.net/" target="_blank" rel="noopener noreferrer">Sarthak Joshi</a> and <a href="https://www.manshukhanna.com/" target="_blank" rel="noopener noreferrer">Manshu Khanna</a></span>
