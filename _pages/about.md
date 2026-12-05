@@ -84,8 +84,9 @@ Please find my CV <a href="../assets/CV_Haomin_202612.pdf" target="_blank" rel="
 </details>
 <!-- <div style="font-size: 0.9em; color: #555; font-style: italic; margin-top: 0; margin-bottom: 25px;">Presentations: HKUST*, 2024 China BEEF International Workshop.</div> -->
 
-**Pricing for Product Awareness in Social Network: An Experimental Study**<br>
-<span style="font-size: 0.9em;">with <a href="https://likklab.com/" target="_blank" rel="noopener noreferrer">King King Li</a> and <a href="https://yujingxu.weebly.com/" target="_blank" rel="noopener noreferrer">Yujing Xu</a></span>
+**Pricing Under Awareness Diffusion in Social Network**<br>
+<span style="font-size: 0.9em;">with <a href="https://likklab.com/" target="_blank" rel="noopener noreferrer">King King Li</a> and <a href="https://yujingxu.weebly.com/" target="_blank" rel="noopener noreferrer">Yujing Xu</a></span><br>
+<em style="font-size: 0.9em;">In Preparation for Submission</em>
 
 <details style="margin-bottom: 5px;">
   <summary>Abstract</summary>
